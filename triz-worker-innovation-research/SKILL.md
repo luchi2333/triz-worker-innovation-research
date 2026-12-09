@@ -19,6 +19,10 @@ metadata:
 
 G4 涉及重复测量或方案效果对比时，按需加载 [experimental-design-and-statistics.md](references/experimental-design-and-statistics.md)，缺数据时交付协议。G5 可用报告源 `reader_entry` 选择工程审查或评奖答辩入口，复用相同 claim/figure ID 和证据等级。`priority_for_validation` 表示优先验证假设，不能证明工程胜出；`no_robust_winner` 可明确保留在阶段稿，完整交付要求仍适用。
 
+## 决策驱动研究（2.11 候选，评估期）
+
+在不改变 G0—G5、G1.5 授权、F/M/S/H、矩阵与安全硬闸门的前提下，可按明确委托选择 `decision_pilot`。这是研究执行策略，不是新增交付层级或阶段；默认沿用现有标准流程，未经配对评估不得宣称质量提升或自动启用。唯一操作定义见 [research-workflow.md](references/research-workflow.md) 的“决策驱动试行协议”。试行记录复用原有研究台账及 research-record 中已有字段，避免第二套事实源；不把试行记录或人工复核冒充 strict PASS。G2 按命题决策影响排序，最终完整研究的七轨及原始日志要求不变。若建议复用、暂停或退出，获得用户决定后交付阶段决策说明，不标记 G5 完成。无须另装 System Thinking 或多代理框架。
+
 ## 检查与更新 Skill
 
 用户要求检查、下载 GitHub 最新版、更新或回退本 Skill 时，按 [skill-update.md](references/skill-update.md) 进入维护模式，执行 `scripts/update_skill.py`；不进入 G0–G5。默认只检查，明确更新授权执行 `--apply`，校验后替换并保留备份。本机版本更高时不降级。
